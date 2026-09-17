@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Ferex Ventures</title>
+  <rect width="512" height="512" rx="96" fill="#700038"/>
+  <path fill="#F8EEE8" d="M132 112h248v72H218v66h137v70H218v120h-86V112Z"/>
+  <circle cx="374" cy="392" r="36" fill="#D44B78"/>
+</svg>

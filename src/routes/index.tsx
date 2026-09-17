@@ -3,16 +3,19 @@ import { ArrowRight, Check, ChevronDown, Menu, X } from "lucide-react";
 import { useEffect, useState, type FormEvent } from "react";
 
 import { Button } from "@/components/ui/button";
-import cloudAsset from "@/assets/cloud.png.asset.json";
 import earthAsset from "@/assets/earth.png.asset.json";
-import planeAsset from "@/assets/plane.png.asset.json";
+import socialShareAsset from "@/assets/ferex-social-share.jpg.asset.json";
 import educationStudentsAsset from "@/assets/teenagers-watching-some-videos_1098-2569.jpg.asset.json";
 import educationStudyAsset from "@/assets/college-girl-boy-studying-together.jpg.asset.json";
-import educationSchoolAsset from "@/assets/group-school-best-friends.jpg.asset.json";
+import educationClassroomAsset from "@/assets/education-classroom.jpg.asset.json";
 import tradePortAsset from "@/assets/industrial-port-container-yard.jpg.asset.json";
 import tradeTeamAsset from "@/assets/group-six-indian-businessman-suits-posed-outdoor-winter-day-europe-looking-laptop.jpg.asset.json";
+import businessFinanceAsset from "@/assets/business-finance.avif.asset.json";
 import frozenProductionAsset from "@/assets/technologist-white-coat-is-warehouse-cheese-shop-production-butter-cheese-quality-control-dairy-plant-racks-with-cheese_645730-483.jpg.asset.json";
 import digitalTeamAsset from "@/assets/colleagues-working-project-discussing-details.jpg.asset.json";
+import digitalAnalystAsset from "@/assets/digital-analyst.jpg.asset.json";
+
+const socialShareUrl = `https://id-preview--d5789eba-73c1-456c-a0d9-78ddb4e26860.lovable.app${socialShareAsset.url}`;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -22,7 +25,9 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Ferex Ventures | Building Opportunities" },
       { property: "og:description", content: "One group. Four business verticals. Endless possibilities." },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: socialShareUrl },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: socialShareUrl },
     ],
   }),
   component: Index,
@@ -33,13 +38,13 @@ const businesses = [
     id: "education", number: "01", name: "Ferex Education", strap: "Your Journey. Our Guidance. Your Future.",
     copy: "We help students navigate international education opportunities with structured guidance across university applications, documentation, admissions, visa processes, and related services.",
     services: ["Education Counselling", "University Selection", "Application Support", "Admission Assistance", "Document Guidance", "Visa Assistance", "Process Tracking", "Student Support"],
-    cta: "Start Your Education Journey", images: [educationStudentsAsset.url, educationStudyAsset.url, educationSchoolAsset.url],
+    cta: "Start Your Education Journey", images: [educationClassroomAsset.url, educationStudentsAsset.url, educationStudyAsset.url],
   },
   {
     id: "trade", number: "02", name: "Ferex Global Trade", strap: "Connecting Markets. Moving Opportunities.",
     copy: "We connect businesses with international trade opportunities through structured sourcing, order coordination, documentation, shipment management, and transaction support.",
     services: ["International Sourcing", "Product Procurement", "Import & Export Coordination", "Trade Order Management", "Commercial Documentation", "Shipment Coordination", "Compliance Documentation", "International Business Support"],
-    cta: "Discuss Your Trade Requirement", images: [tradePortAsset.url, tradeTeamAsset.url],
+    cta: "Discuss Your Trade Requirement", images: [tradePortAsset.url, tradeTeamAsset.url, businessFinanceAsset.url],
   },
   {
     id: "frozen", number: "03", name: "Rimi Frozen", strap: "Quality Products. Reliable Distribution.",
@@ -51,7 +56,7 @@ const businesses = [
     id: "digital", number: "04", name: "Ferex Digital", strap: "Digital Solutions Built Around Your Business.",
     copy: "We create websites, digital platforms, business applications, and automation around real requirements—improving operations, customer experiences, and digital presence.",
     services: ["Business Websites", "Custom Web Applications", "Mobile Applications", "CRM & ERP Systems", "Process Automation", "AI-Powered Solutions", "Business Dashboards", "E-Commerce & Integration"],
-    cta: "Discuss Your Project", images: [digitalTeamAsset.url],
+    cta: "Discuss Your Project", images: [digitalAnalystAsset.url, digitalTeamAsset.url],
   },
 ];
 
@@ -146,10 +151,8 @@ function Index() {
       <section className="hero-section relative flex min-h-[94svh] items-center overflow-hidden bg-primary pt-28 text-primary-foreground">
         <div className="hero-grid absolute inset-0 opacity-25" />
         <div className="hero-organic" aria-hidden="true">
-          <div className="earth">
+          <div className="earth" aria-label="Rotating globe">
             <div className="earth-track"><img src={earthAsset.url} alt="" /><img src={earthAsset.url} alt="" /></div>
-            <div className="cloud-track"><img src={cloudAsset.url} alt="" /><img src={cloudAsset.url} alt="" /></div>
-            <img className="hero-plane" src={planeAsset.url} alt="" />
           </div>
         </div>
         <div className="hero-content relative z-10 mx-auto grid w-full max-w-[1440px] px-5 py-14 lg:px-10 lg:py-20">
