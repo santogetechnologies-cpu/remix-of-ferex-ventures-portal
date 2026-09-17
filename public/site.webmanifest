@@ -1,0 +1,13 @@
+{
+  "name": "Ferex Ventures",
+  "short_name": "Ferex",
+  "description": "Building opportunities across education, global trade, food distribution, and digital solutions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8EEE8",
+  "theme_color": "#700038",
+  "icons": [
+    { "src": "/app-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/app-icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
