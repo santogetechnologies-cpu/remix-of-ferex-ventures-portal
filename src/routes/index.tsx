@@ -4,15 +4,10 @@ import { useEffect, useState, type FormEvent } from "react";
 
 import { Button } from "@/components/ui/button";
 import earthAsset from "@/assets/earth.png.asset.json";
+import planeAsset from "@/assets/plane.png.asset.json";
 import socialShareAsset from "@/assets/ferex-social-share.jpg.asset.json";
 import educationStudentsAsset from "@/assets/teenagers-watching-some-videos_1098-2569.jpg.asset.json";
-import educationStudyAsset from "@/assets/college-girl-boy-studying-together.jpg.asset.json";
-import educationClassroomAsset from "@/assets/education-classroom.jpg.asset.json";
 import tradePortAsset from "@/assets/industrial-port-container-yard.jpg.asset.json";
-import tradeTeamAsset from "@/assets/group-six-indian-businessman-suits-posed-outdoor-winter-day-europe-looking-laptop.jpg.asset.json";
-import businessFinanceAsset from "@/assets/business-finance.avif.asset.json";
-import frozenProductionAsset from "@/assets/technologist-white-coat-is-warehouse-cheese-shop-production-butter-cheese-quality-control-dairy-plant-racks-with-cheese_645730-483.jpg.asset.json";
-import digitalTeamAsset from "@/assets/colleagues-working-project-discussing-details.jpg.asset.json";
 import digitalAnalystAsset from "@/assets/digital-analyst.jpg.asset.json";
 
 const socialShareUrl = `https://id-preview--d5789eba-73c1-456c-a0d9-78ddb4e26860.lovable.app${socialShareAsset.url}`;
@@ -38,25 +33,25 @@ const businesses = [
     id: "education", number: "01", name: "Ferex Education", strap: "Your Journey. Our Guidance. Your Future.",
     copy: "We help students navigate international education opportunities with structured guidance across university applications, documentation, admissions, visa processes, and related services.",
     services: ["Education Counselling", "University Selection", "Application Support", "Admission Assistance", "Document Guidance", "Visa Assistance", "Process Tracking", "Student Support"],
-    cta: "Start Your Education Journey", images: [educationClassroomAsset.url, educationStudentsAsset.url, educationStudyAsset.url],
+    cta: "Start Your Education Journey", images: [educationStudentsAsset.url],
   },
   {
     id: "trade", number: "02", name: "Ferex Global Trade", strap: "Connecting Markets. Moving Opportunities.",
     copy: "We connect businesses with international trade opportunities through structured sourcing, order coordination, documentation, shipment management, and transaction support.",
     services: ["International Sourcing", "Product Procurement", "Import & Export Coordination", "Trade Order Management", "Commercial Documentation", "Shipment Coordination", "Compliance Documentation", "International Business Support"],
-    cta: "Discuss Your Trade Requirement", images: [tradePortAsset.url, tradeTeamAsset.url, businessFinanceAsset.url],
+    cta: "Discuss Your Trade Requirement", images: [tradePortAsset.url],
   },
   {
     id: "frozen", number: "03", name: "Rimi Frozen", strap: "Quality Products. Reliable Distribution.",
     copy: "Rimi Frozen supplies frozen food products to distributors, wholesalers, retailers, food businesses, and institutional buyers through a dependable distribution network.",
     services: ["Frozen Food Distribution", "Wholesale Supply", "Retail Supply", "Distributor Partnerships", "Bulk Orders", "Availability Management", "Delivery Coordination", "Batch & Product Tracking"],
-    cta: "Become a Business Partner", images: [frozenProductionAsset.url],
+    cta: "Become a Business Partner", images: [],
   },
   {
     id: "digital", number: "04", name: "Ferex Digital", strap: "Digital Solutions Built Around Your Business.",
     copy: "We create websites, digital platforms, business applications, and automation around real requirements—improving operations, customer experiences, and digital presence.",
     services: ["Business Websites", "Custom Web Applications", "Mobile Applications", "CRM & ERP Systems", "Process Automation", "AI-Powered Solutions", "Business Dashboards", "E-Commerce & Integration"],
-    cta: "Discuss Your Project", images: [digitalAnalystAsset.url, digitalTeamAsset.url],
+    cta: "Discuss Your Project", images: [digitalAnalystAsset.url],
   },
 ];
 
@@ -153,6 +148,7 @@ function Index() {
         <div className="hero-organic" aria-hidden="true">
           <div className="earth" aria-label="Rotating globe">
             <div className="earth-track"><img src={earthAsset.url} alt="" /><img src={earthAsset.url} alt="" /></div>
+            <div className="plane-orbit"><img src={planeAsset.url} alt="" /></div>
           </div>
         </div>
         <div className="hero-content relative z-10 mx-auto grid w-full max-w-[1440px] px-5 py-14 lg:px-10 lg:py-20">
@@ -177,9 +173,9 @@ function Index() {
           <div className="mb-14 grid gap-5 lg:grid-cols-2 lg:items-end"><div><p className="section-label">Our businesses</p><h2 className="mt-4 font-display text-5xl font-semibold leading-none lg:text-7xl">Four businesses.<br/>One growing venture.</h2></div><p className="max-w-xl text-muted-foreground lg:justify-self-end">Specialized businesses serving customers and organizations across distinctly different industries.</p></div>
           <div className="business-grid">
             {businesses.map((business, index) => <article key={business.id} id={business.id} className={`business-card scroll-mt-24 ${index === 0 || index === 3 ? "business-card-wide business-card-dark" : ""}`}>
-              <div className={`business-photo-strip business-photo-strip-${business.images.length}`}>
-                {business.images.map((image, imageIndex) => <img key={image} src={image} loading="lazy" alt={`${business.name} ${imageIndex === 0 ? "services" : "team"}`} />)}
-              </div>
+              {business.images.length > 0 && <div className="business-photo-strip business-photo-strip-1">
+                {business.images.map((image) => <img key={image} src={image} loading="lazy" alt={`${business.name} services`} />)}
+              </div>}
               <div className="business-number">{business.number}</div><p className="section-label text-accent">{business.name}</p><h3 className="mt-4 max-w-[16ch] font-display text-3xl font-semibold leading-tight lg:text-5xl">{business.strap}</h3><p className="mt-6 max-w-2xl leading-relaxed text-card-foreground/68">{business.copy}</p>
               {business.id === "trade" && <div className="mt-8 flex flex-wrap gap-2 text-[10px] font-semibold uppercase text-card-foreground/60"><span>Inquiry</span><span>→</span><span>Order</span><span>→</span><span>Documentation</span><span>→</span><span>Shipment</span><span>→</span><span>Delivery</span></div>}
               <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-3 border-t border-current/15 pt-6">{business.services.map((service) => <span key={service} className="flex gap-2 text-sm text-card-foreground/75"><Check className="mt-0.5 size-3.5 shrink-0 text-accent" />{service}</span>)}</div>
