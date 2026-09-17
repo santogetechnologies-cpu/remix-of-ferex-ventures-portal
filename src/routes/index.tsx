@@ -9,6 +9,7 @@ import planeAsset from "@/assets/plane.png.asset.json";
 import socialShareAsset from "@/assets/ferex-social-share.jpg.asset.json";
 import educationStudentsAsset from "@/assets/teenagers-watching-some-videos_1098-2569.jpg.asset.json";
 import tradePortAsset from "@/assets/industrial-port-container-yard.jpg.asset.json";
+import frozenAsset from "@/assets/technologist-white-coat-is-warehouse-cheese-shop-production-butter-cheese-quality-control-dairy-plant-racks-with-cheese_645730-483.jpg.asset.json";
 import digitalAnalystAsset from "@/assets/digital-analyst.jpg.asset.json";
 
 const socialShareUrl = resolveAssetUrl(socialShareAsset.url);
@@ -46,7 +47,7 @@ const businesses = [
     id: "frozen", number: "03", name: "Rimi Frozen", strap: "Quality Products. Reliable Distribution.",
     copy: "Rimi Frozen supplies frozen food products to distributors, wholesalers, retailers, food businesses, and institutional buyers through a dependable distribution network.",
     services: ["Frozen Food Distribution", "Wholesale Supply", "Retail Supply", "Distributor Partnerships", "Bulk Orders", "Availability Management", "Delivery Coordination", "Batch & Product Tracking"],
-    cta: "Become a Business Partner", images: [],
+    cta: "Become a Business Partner", images: [resolveAssetUrl(frozenAsset.url)],
   },
   {
     id: "digital", number: "04", name: "Ferex Digital", strap: "Digital Solutions Built Around Your Business.",
@@ -174,12 +175,12 @@ function Index() {
           <div className="mb-14 grid gap-5 lg:grid-cols-2 lg:items-end"><div><p className="section-label">Our businesses</p><h2 className="mt-4 font-display text-5xl font-semibold leading-none lg:text-7xl">Four businesses.<br/>One growing venture.</h2></div><p className="max-w-xl text-muted-foreground lg:justify-self-end">Specialized businesses serving customers and organizations across distinctly different industries.</p></div>
           <div className="business-grid">
             {businesses.map((business, index) => <article key={business.id} id={business.id} className={`business-card scroll-mt-24 ${index === 0 || index === 3 ? "business-card-wide business-card-dark" : ""}`}>
-              {business.images.length > 0 && <div className="business-photo-strip business-photo-strip-1">
+              {business.images.length > 0 && <div className={`business-photo-strip business-photo-strip-${Math.min(business.images.length, 3)}`}>
                 {business.images.map((image) => <img key={image} src={image} loading="lazy" alt={`${business.name} services`} />)}
               </div>}
               <div className="business-number">{business.number}</div><p className="section-label text-accent">{business.name}</p><h3 className="mt-4 max-w-[16ch] font-display text-3xl font-semibold leading-tight lg:text-5xl">{business.strap}</h3><p className="mt-6 max-w-2xl leading-relaxed text-card-foreground/68">{business.copy}</p>
               {business.id === "trade" && <div className="mt-8 flex flex-wrap gap-2 text-[10px] font-semibold uppercase text-card-foreground/60"><span>Inquiry</span><span>→</span><span>Order</span><span>→</span><span>Documentation</span><span>→</span><span>Shipment</span><span>→</span><span>Delivery</span></div>}
-              <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-3 border-t border-current/15 pt-6">{business.services.map((service) => <span key={service} className="flex gap-2 text-sm text-card-foreground/75"><Check className="mt-0.5 size-3.5 shrink-0 text-accent" />{service}</span>)}</div>
+              <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-3 border-t border-current/15 pt-6">{business.services.map((service) => <span key={service} className="flex gap-2 text-sm text-card-foreground/75"><Check className="mt-0.5 size-3.5 shrink-0 text-accent" />{service}</span>)}</div>
               <div className="mt-9"><ArrowLink href="#contact" light={index === 0 || index === 3}>{business.cta}</ArrowLink></div>
             </article>)}
           </div>
