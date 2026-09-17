@@ -3,6 +3,7 @@ import { ArrowRight, Check, ChevronDown, Menu, X } from "lucide-react";
 import { useEffect, useState, type FormEvent } from "react";
 
 import { Button } from "@/components/ui/button";
+import { resolveAssetUrl } from "@/lib/assets";
 import earthAsset from "@/assets/earth.png.asset.json";
 import planeAsset from "@/assets/plane.png.asset.json";
 import socialShareAsset from "@/assets/ferex-social-share.jpg.asset.json";
@@ -10,7 +11,7 @@ import educationStudentsAsset from "@/assets/teenagers-watching-some-videos_1098
 import tradePortAsset from "@/assets/industrial-port-container-yard.jpg.asset.json";
 import digitalAnalystAsset from "@/assets/digital-analyst.jpg.asset.json";
 
-const socialShareUrl = `https://id-preview--d5789eba-73c1-456c-a0d9-78ddb4e26860.lovable.app${socialShareAsset.url}`;
+const socialShareUrl = resolveAssetUrl(socialShareAsset.url);
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -33,13 +34,13 @@ const businesses = [
     id: "education", number: "01", name: "Ferex Education", strap: "Your Journey. Our Guidance. Your Future.",
     copy: "We help students navigate international education opportunities with structured guidance across university applications, documentation, admissions, visa processes, and related services.",
     services: ["Education Counselling", "University Selection", "Application Support", "Admission Assistance", "Document Guidance", "Visa Assistance", "Process Tracking", "Student Support"],
-    cta: "Start Your Education Journey", images: [educationStudentsAsset.url],
+    cta: "Start Your Education Journey", images: [resolveAssetUrl(educationStudentsAsset.url)],
   },
   {
     id: "trade", number: "02", name: "Ferex Global Trade", strap: "Connecting Markets. Moving Opportunities.",
     copy: "We connect businesses with international trade opportunities through structured sourcing, order coordination, documentation, shipment management, and transaction support.",
     services: ["International Sourcing", "Product Procurement", "Import & Export Coordination", "Trade Order Management", "Commercial Documentation", "Shipment Coordination", "Compliance Documentation", "International Business Support"],
-    cta: "Discuss Your Trade Requirement", images: [tradePortAsset.url],
+    cta: "Discuss Your Trade Requirement", images: [resolveAssetUrl(tradePortAsset.url)],
   },
   {
     id: "frozen", number: "03", name: "Rimi Frozen", strap: "Quality Products. Reliable Distribution.",
@@ -51,7 +52,7 @@ const businesses = [
     id: "digital", number: "04", name: "Ferex Digital", strap: "Digital Solutions Built Around Your Business.",
     copy: "We create websites, digital platforms, business applications, and automation around real requirements—improving operations, customer experiences, and digital presence.",
     services: ["Business Websites", "Custom Web Applications", "Mobile Applications", "CRM & ERP Systems", "Process Automation", "AI-Powered Solutions", "Business Dashboards", "E-Commerce & Integration"],
-    cta: "Discuss Your Project", images: [digitalAnalystAsset.url],
+    cta: "Discuss Your Project", images: [resolveAssetUrl(digitalAnalystAsset.url)],
   },
 ];
 
@@ -147,8 +148,8 @@ function Index() {
         <div className="hero-grid absolute inset-0 opacity-25" />
         <div className="hero-organic" aria-hidden="true">
           <div className="earth" aria-label="Rotating globe">
-            <div className="earth-track"><img src={earthAsset.url} alt="" /><img src={earthAsset.url} alt="" /></div>
-            <div className="plane-orbit"><img src={planeAsset.url} alt="" /></div>
+            <div className="earth-track"><img src={resolveAssetUrl(earthAsset.url)} alt="" /><img src={resolveAssetUrl(earthAsset.url)} alt="" /></div>
+            <div className="plane-orbit"><img src={resolveAssetUrl(planeAsset.url)} alt="" /></div>
           </div>
         </div>
         <div className="hero-content relative z-10 mx-auto grid w-full max-w-[1440px] px-5 py-14 lg:px-10 lg:py-20">
