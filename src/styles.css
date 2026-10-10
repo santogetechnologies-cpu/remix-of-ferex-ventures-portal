@@ -67,26 +67,26 @@
 
 :root {
   --radius: 0.4rem;
-  --background: oklch(0.965 0.012 73);
+  --background: oklch(1 0 0);
   --foreground: oklch(0.18 0.012 350);
-  --card: oklch(0.985 0.006 73);
+  --card: oklch(0.985 0.002 250);
   --card-foreground: oklch(0.18 0.012 350);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.129 0.042 264.695);
   --primary: oklch(0.31 0.13 354);
   --primary-bright: oklch(0.43 0.16 354);
   --primary-foreground: oklch(0.965 0.012 73);
-  --why: oklch(0.275 0.125 328);
-  --secondary: oklch(0.925 0.022 63);
+  --why: oklch(0.205 0.008 350);
+  --secondary: oklch(0.965 0.003 250);
   --secondary-foreground: oklch(0.25 0.08 354);
-  --muted: oklch(0.925 0.014 63);
+  --muted: oklch(0.955 0.003 250);
   --muted-foreground: oklch(0.48 0.025 350);
   --accent: oklch(0.48 0.17 354);
   --accent-foreground: oklch(0.98 0.01 73);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.82 0.025 45);
-  --input: oklch(0.82 0.025 45);
+  --border: oklch(0.89 0.005 250);
+  --input: oklch(0.89 0.005 250);
   --ring: oklch(0.48 0.17 354);
   --shadow-button: 0 12px 30px -14px oklch(0.12 0.06 354 / 45%);
   --hero-surface: oklch(1 0 0);
@@ -290,4 +290,81 @@ footer a:hover { color:var(--background); }
   .hero-organic{transform:none!important}
   .earth-track,.plane-orbit img{animation:none!important}
   *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+/* Editorial rhythm shared across every section. */
+main > section > div.mx-auto, main > footer > div, header > div { max-width:1280px; }
+main > section:not(.hero-section) { padding-block:88px; }
+header { border-bottom-color:var(--border); }
+.section-label { letter-spacing:0; font-size:.7rem; }
+.nav-link { font-size:.8rem; }
+.hero-section { min-height:740px; }
+.hero-content { padding-block:96px; grid-template-columns:minmax(0,1fr) minmax(330px,40%); }
+.hero-copy h1 { font-size:80px; line-height:1; max-width:10ch; }
+.hero-copy > p:first-child { border-left:3px solid var(--primary); padding-left:14px; }
+.hero-copy > p:nth-of-type(2) { max-width:420px; line-height:1.8; }
+.hero-organic { right:max(5%,calc((100% - 1200px)/2)); bottom:50%; width:min(34vw,430px); transform:translateY(50%); }
+.business-grid { grid-template-columns:minmax(0,1fr); gap:0; }
+.business-card, .business-card:nth-child(1), .business-card:nth-child(4) { grid-column:auto; min-height:0; padding:42px 0; border:0; border-top:1px solid var(--border); background:var(--background); color:var(--foreground); }
+.business-card-dark p,.business-card-dark span,.business-card-dark a,.business-card-dark .section-label,.business-card-dark svg { color:var(--foreground); }
+.business-card .section-label { color:var(--primary); }
+.business-card h3 { max-width:22ch; }
+.business-card p:not(.section-label) { color:var(--muted-foreground); }
+.business-card .business-number { font-size:48px; color:var(--primary); margin-bottom:20px; }
+.business-photo-strip,.business-card-wide .business-photo-strip { height:310px; margin:0 0 32px; border-radius:4px; background:var(--secondary); }
+.business-photo-strip img { object-position:center; }
+.business-card a { color:var(--primary); }
+.principle-grid { background:transparent; gap:0 28px; }
+.principle { padding:28px 0; border-top:1px solid color-mix(in oklab,var(--primary-foreground) 24%,transparent); }
+.principle h3 { margin-top:20px; }
+.principle span { color:var(--primary-foreground); opacity:.6; }
+.audience-row { transition:background .2s,padding .2s; }
+.audience-row:hover { background:var(--secondary); padding-inline:16px; }
+.enquiry-form { padding:0; border:0; background:transparent; backdrop-filter:none; gap:24px; }
+.enquiry-form label { letter-spacing:0; text-transform:none; font-size:.8rem; }
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea { border-radius:3px; }
+.cta-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:0; }
+.cta-card { min-height:300px; padding:32px; background:transparent; border:0; border-top:1px solid var(--border); }
+.cta-feature { grid-row:auto; min-height:300px; }
+.cta-card h3,.cta-feature h3 { font-size:26px; max-width:25ch; }
+.cta-card .business-number { font-size:36px; color:var(--primary); }
+.partner-list span { padding:16px 0; }
+.approach-step { min-height:240px; background:var(--secondary); }
+.approach-step h3 { margin-top:36px; }
+details summary { transition:color .2s; }
+details[open] summary { color:var(--accent-foreground); }
+.final-ring { display:none; }
+footer { padding-top:64px; }
+@media(min-width:1024px){
+  .business-card { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1fr); column-gap:64px; align-content:start; padding-block:64px; }
+  .business-card > * { grid-column:2; }
+  .business-card .business-photo-strip { grid-column:1; grid-row:1 / span 8; height:100%; min-height:540px; margin:0; }
+  .business-card:nth-child(even) { grid-template-columns:minmax(0,1fr) minmax(0,.9fr); }
+  .business-card:nth-child(even) > * { grid-column:1; }
+  .business-card:nth-child(even) .business-photo-strip { grid-column:2; }
+  .business-card h3 { font-size:40px; }
+  .business-card .business-number { margin-bottom:24px; }
+  .business-card > .mt-8 { margin-top:24px; }
+  .business-card > .mt-9 { margin-top:28px; }
+}
+@media(max-width:1023px){
+  main > section:not(.hero-section) { padding-block:64px; }
+  .hero-section { min-height:880px; }
+  .hero-content { padding-top:48px; padding-bottom:380px; }
+  .hero-copy h1 { font-size:72px; }
+  .hero-organic { right:50%; bottom:40px; width:320px; transform:translateX(50%); }
+}
+@media(max-width:639px){
+  main > section:not(.hero-section) { padding-block:52px; }
+  .hero-section { min-height:800px; }
+  .hero-content { padding-top:24px; padding-bottom:330px; }
+  .hero-copy h1 { font-size:48px; }
+  .hero-organic { width:270px; bottom:32px; }
+  .hero-copy .flex a { font-size:13px; padding-inline:16px; }
+  .business-card h3 { font-size:32px; }
+  .business-photo-strip,.business-card-wide .business-photo-strip { height:270px; }
+  .cta-grid { grid-template-columns:1fr; }
+  .cta-card { padding:28px 0; min-height:0; }
+  .cta-card > a { margin-top:8px; }
+  .approach-step { min-height:0; }
 }
