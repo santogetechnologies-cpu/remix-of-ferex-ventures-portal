@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep the hero globe as a CSS-animated geographic texture with separate lighting and plane layers; this preserves lightweight animation without introducing a 3D runtime.
+- Keep section-specific grids in the shared stylesheet, with mobile stacking rules; this gives the homepage varied layouts without duplicating content.
