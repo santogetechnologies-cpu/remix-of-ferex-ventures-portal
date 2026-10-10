@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep the hero globe as a CSS-animated geographic texture with separate lighting and plane layers; this preserves lightweight animation without introducing a 3D runtime.
