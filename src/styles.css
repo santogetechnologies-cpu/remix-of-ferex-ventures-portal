@@ -89,6 +89,11 @@
   --input: oklch(0.82 0.025 45);
   --ring: oklch(0.48 0.17 354);
   --shadow-button: 0 12px 30px -14px oklch(0.12 0.06 354 / 45%);
+  --hero-surface: oklch(1 0 0);
+  --earth-ocean: oklch(0.48 0.16 250);
+  --earth-shade: oklch(0.16 0.045 250 / 60%);
+  --earth-highlight: oklch(1 0 0 / 24%);
+  --earth-shadow: 0 26px 54px -24px oklch(0.35 0.07 250 / 28%);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -173,14 +178,14 @@
 .mobile-businesses>div a { display:flex; min-width:0; align-items:center; justify-content:space-between; gap:.4rem; font-size:.78rem; color:oklch(1 0 0 / 76%); }
 .mobile-businesses svg { width:.8rem; height:.8rem; flex-shrink:0; }
 .mobile-mega-footer { padding-top:1.5rem; font-size:.65rem; font-weight:600; text-transform:uppercase; color:oklch(1 0 0 / 48%); }
-.hero-grid { background-image:linear-gradient(to right,oklch(1 0 0 / 8%) 1px,transparent 1px),linear-gradient(to bottom,oklch(1 0 0 / 8%) 1px,transparent 1px); background-size:80px 80px; }
+.hero-section { background:var(--hero-surface); color:var(--foreground); }
 .hero-content { grid-template-columns:minmax(0,1fr) minmax(330px,42%); }
 .hero-copy { grid-column:1; }
 .hero-organic { position:absolute; right:6%; bottom:9%; width:min(34vw,480px); aspect-ratio:1; display:grid; place-items:center; transform:translate3d(0,calc(var(--page-scroll,0px) * .025),0); }
-.earth { position:relative; width:100%; aspect-ratio:1; overflow:hidden; border-radius:50%; background:var(--primary); box-shadow:inset -34px -18px 70px oklch(0.08 0.02 250 / 70%),0 32px 70px oklch(0.12 0.07 350 / 35%); }
-.earth::after { content:""; position:absolute; inset:0; border-radius:50%; box-shadow:inset 24px 12px 42px oklch(1 0 0 / 10%),inset -18px -8px 38px oklch(0.08 0.02 250 / 42%); pointer-events:none; }
-.earth-track { position:absolute; inset:0 auto 0 0; display:flex; width:200%; animation:earth-spin 12s linear infinite; }
-.earth-track img { width:50%; height:100%; max-width:none; object-fit:cover; }
+.earth { position:relative; width:100%; aspect-ratio:1; overflow:hidden; border-radius:50%; background:var(--earth-ocean); box-shadow:var(--earth-shadow); isolation:isolate; }
+.earth::after { content:""; position:absolute; inset:0; z-index:1; border-radius:50%; box-shadow:inset 18px 14px 40px var(--earth-highlight),inset -35px -12px 60px var(--earth-shade); pointer-events:none; }
+.earth-track { position:absolute; inset:0 auto 0 0; display:flex; width:400%; animation:earth-spin 36s linear infinite; will-change:transform; }
+.earth-track img { width:50%; height:100%; max-width:none; object-fit:fill; }
 .plane-orbit { position:absolute; inset:12%; z-index:2; }
 .plane-orbit img { position:absolute; left:3%; top:48%; width:22%; height:auto; transform:translateY(-50%) rotate(-12deg); filter:drop-shadow(0 5px 7px oklch(0.08 0.02 250 / 38%)); animation:plane-flight 8s ease-in-out infinite; }
 @keyframes earth-spin { to { transform:translateX(-50%); } }

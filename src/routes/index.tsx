@@ -4,7 +4,7 @@ import { useEffect, useState, type FormEvent } from "react";
 
 import { Button } from "@/components/ui/button";
 import { resolveAssetUrl } from "@/lib/assets";
-import earthAsset from "@/assets/earth.png.asset.json";
+import earthAsset from "@/assets/ferex-earth-blue.jpg.asset.json";
 import planeAsset from "@/assets/plane.png.asset.json";
 import socialShareAsset from "@/assets/ferex-social-share.jpg.asset.json";
 import educationStudentsAsset from "@/assets/teenagers-watching-some-videos_1098-2569.jpg.asset.json";
@@ -145,8 +145,7 @@ function Index() {
         </nav>}
       </header>
 
-      <section className="hero-section relative flex min-h-[94svh] items-center overflow-hidden bg-primary pt-28 text-primary-foreground">
-        <div className="hero-grid absolute inset-0 opacity-25" />
+      <section className="hero-section relative flex min-h-[94svh] items-center overflow-hidden pt-28">
         <div className="hero-organic" aria-hidden="true">
           <div className="earth" aria-label="Rotating globe">
             <div className="earth-track"><img src={resolveAssetUrl(earthAsset.url)} alt="" /><img src={resolveAssetUrl(earthAsset.url)} alt="" /></div>
@@ -155,10 +154,10 @@ function Index() {
         </div>
         <div className="hero-content relative z-10 mx-auto grid w-full max-w-[1440px] px-5 py-14 lg:px-10 lg:py-20">
           <div className="hero-copy max-w-[760px]">
-            <p className="mb-6 text-[11px] font-semibold uppercase text-primary-foreground/65">One Group · Four Businesses · Global Reach</p>
-            <h1 className="max-w-[10ch] font-display text-[clamp(3.1rem,8.5vw,8.5rem)] font-semibold leading-[.88] text-primary-foreground">Connecting Opportunities.</h1>
-            <p className="mt-7 text-sm font-medium text-primary-foreground/75 sm:text-base">Education · Global Trade · Food Distribution · Digital Solutions</p>
-            <div className="mt-9 flex flex-wrap gap-3"><Button asChild variant="ivory" size="xl"><a href="#businesses">Explore Our Businesses <ArrowRight /></a></Button><Button asChild variant="inverse" size="xl"><a href="#contact">Talk to Us <ArrowRight /></a></Button></div>
+            <p className="mb-6 text-[11px] font-semibold uppercase text-muted-foreground">One Group · Four Businesses · Global Reach</p>
+            <h1 className="max-w-[10ch] font-display text-[clamp(3.1rem,8.5vw,8.5rem)] font-semibold leading-[.88] text-primary">Connecting Opportunities.</h1>
+            <p className="mt-7 text-sm font-medium text-muted-foreground sm:text-base">Education · Global Trade · Food Distribution · Digital Solutions</p>
+            <div className="mt-9 flex flex-wrap gap-3"><Button asChild size="xl"><a href="#businesses">Explore Our Businesses <ArrowRight /></a></Button><Button asChild variant="outline" size="xl"><a href="#contact">Talk to Us <ArrowRight /></a></Button></div>
           </div>
         </div>
       </section>
