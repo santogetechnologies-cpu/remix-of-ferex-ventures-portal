@@ -82,22 +82,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "FEREX VENTURES PRIVATE LIMITED | International Business Group" },
+      { title: "FEREX Ventures | Education · Global Trade · Digital" },
       {
         name: "description",
         content:
-          "Official corporate website of FEREX VENTURES PRIVATE LIMITED (CIN: U46900KL2026PTC100662). Connecting FEREX Education, FEREX Global Trade, and FEREX Digital across India and international markets.",
+          "FEREX Ventures connects FEREX Education, FEREX Global Trade, and FEREX Digital across India and Europe.",
       },
-      { name: "author", content: "FEREX VENTURES PRIVATE LIMITED" },
+      { name: "author", content: "FEREX Ventures" },
       { name: "theme-color", content: "#5A0122" },
       {
         property: "og:title",
-        content: "FEREX VENTURES PRIVATE LIMITED | International Business Group",
+        content: "FEREX Ventures | Building Across Borders",
       },
       {
         property: "og:description",
         content:
-          "Three focused divisions — FEREX Education, FEREX Global Trade, and FEREX Digital — under one verified Indian corporate entity.",
+          "Three focused divisions — FEREX Education, FEREX Global Trade, and FEREX Digital — uniting India and Poland.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.ferexventures.com/" },

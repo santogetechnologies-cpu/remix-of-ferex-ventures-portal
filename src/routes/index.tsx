@@ -24,20 +24,20 @@ import partnershipsMeetingImg from "@/assets/generated/partnerships-meeting.jpg"
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "FEREX VENTURES PRIVATE LIMITED | International Business Group" },
+      { title: "FEREX Ventures | Education · Global Trade · Digital" },
       {
         name: "description",
         content:
-          "Official corporate profile of FEREX VENTURES PRIVATE LIMITED (CIN: U46900KL2026PTC100662). Connecting FEREX Education, FEREX Global Trade, and FEREX Digital across India and Poland.",
+          "FEREX Ventures connects international education, cross-border global trade, and digital solutions between India and Europe.",
       },
       {
         property: "og:title",
-        content: "FEREX VENTURES PRIVATE LIMITED | International Business Group",
+        content: "FEREX Ventures | Building Across Borders",
       },
       {
         property: "og:description",
         content:
-          "Three focused divisions — FEREX Education (ferexeducation.com), FEREX Global Trade, and FEREX Digital — governed under one verified Indian corporate entity.",
+          "Three focused divisions — FEREX Education, FEREX Global Trade, and FEREX Digital — uniting India and Poland.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.ferexventures.com/" },
@@ -72,12 +72,12 @@ function Index() {
         />
         <LeadershipSection />
         <FerexAdvisor onSelectCategory={setSelectedCategory} />
-        <GovernanceSection />
         <NewsSection />
         <ContactSection
           selectedCategory={selectedCategory}
           onSelectCategory={setSelectedCategory}
         />
+        <GovernanceSection />
         <FaqAndClosingSection />
       </main>
       <SiteFooter />

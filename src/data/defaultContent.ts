@@ -189,89 +189,79 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
   corporate: {
     legalName: "FEREX VENTURES PRIVATE LIMITED",
     brandName: "FEREX",
-    tagline: "Connecting Education, Global Trade & Digital Innovation",
-    heroEyebrow: "CIN: U46900KL2026PTC100662 · India–Poland Business Group",
-    heroTitle: "Structured for",
-    heroAccent: "International Growth.",
+    tagline: "Education · Global Trade · Digital",
+    heroEyebrow: "India — Poland · International Group",
+    heroTitle: "Building",
+    heroAccent: "Across Borders.",
     heroSubtitle:
-      "FEREX VENTURES PRIVATE LIMITED is an Indian private limited corporate group operating across three focused verticals: FEREX Education, FEREX Global Trade, and FEREX Digital.",
+      "An international business group uniting Education, Global Trade, and Digital Solutions under one roof.",
     introduction:
-      "FEREX VENTURES PRIVATE LIMITED is a diversified corporate entity incorporated in India on 5 February 2026 under the Companies Act, 2013. Designed as a unified parent structure, the company coordinates specialized operations in international education advisory, cross-border commercial trade, and digital technology solutions—building transparent, process-led relationships connecting India with Poland and broader international markets.",
+      "FEREX Ventures connects international education pathways, cross-border commerce, and digital systems under a single corporate group—linking India with Poland and broader European markets.",
     background:
-      "Registered under the Registrar of Companies, Central Registration Centre (Ministry of Corporate Affairs, Government of India), with its registered office in Kothamangalam, Ernakulam, Kerala, FEREX Ventures establishes formal corporate governance from day one so universities, suppliers, buyers, and enterprise clients engage with a verifiable, structured organization.",
+      "Formally established in Kerala, India in February 2026, the group brings structured governance and transparent execution to universities, commercial partners, students, and clients.",
     whyEstablished:
-      "Cross-border opportunities often fragment across disconnected advisors, unverified intermediaries, and manual workflows. FEREX Ventures was established to bring education pathways, commercial sourcing, and digital execution under one accountable corporate umbrella.",
+      "International opportunities often fragment across disconnected advisors and manual processes. FEREX Ventures brings them together under one accountable group.",
     businessModel:
-      "The group operates a unified multi-vertical model: each division retains domain-specific processes, client channels, and roadmaps while drawing on shared corporate governance, statutory compliance, international networks, and internal technology systems built by FEREX Digital.",
+      "Three specialized divisions operate with dedicated workflows while sharing group governance, international networks, and technology systems built internally.",
     indiaPolandSummary:
-      "India serves as the group's registered corporate base and talent-and-demand hub, while Poland anchors our European orientation—initially through international education pathways and extending progressively into bilateral trade exploration and digital collaboration.",
+      "India serves as our corporate and talent base. Poland anchors our European focus—starting with education pathways and expanding thoughtfully into trade and digital collaboration.",
     growthAmbitions:
-      "Rather than rapid, unsupported expansion, our growth plan prioritizes verifiable partner agreements, compliant operational readiness, and phased entry into European and international corridors as each division matures.",
+      "Measured, sustainable expansion driven by verified agreements, regulatory readiness, and phased entry into international corridors.",
     vision:
-      "To build a credible, internationally oriented business group recognized for transparent governance, disciplined cross-border execution, and enduring institutional partnerships between India and Europe.",
+      "To be a trusted international group recognized for transparent governance, disciplined execution, and enduring partnerships between India and Europe.",
     mission:
-      "To simplify international education, enable structured cross-border trade, and deliver practical digital systems—guided by accurate communication, documented processes, and long-term partner value.",
+      "To simplify global education, enable structured trade, and build practical digital platforms grounded in clarity and long-term value.",
     businessPhilosophy:
-      "Understand the requirement thoroughly. Communicate honestly about current capabilities and timelines. Document every process clearly. Build relationships designed to endure beyond a single transaction.",
+      "Understand deeply. Communicate clearly. Document every step. Build relationships that last.",
     internationalOrientation:
-      "Every vertical inside FEREX Ventures is architected for cross-border interoperability—aligning academic documentation standards, international commercial paperwork, and globally accessible digital platforms.",
+      "Every division is designed to work across borders—aligning academic standards, trade documentation, and modern digital platforms.",
     coreValues: [
       {
-        title: "Verified Integrity",
-        description:
-          "Accurate corporate records, transparent capability labeling, and honest communication with every partner and applicant.",
+        title: "Integrity",
+        description: "Accurate information, honest capability labels, and clear accountability.",
       },
       {
-        title: "Structured Governance",
-        description:
-          "Operating within formal Indian corporate law and documented workflows across education, trade, and technology.",
+        title: "Governance",
+        description: "Formal corporate structure and documented processes across every vertical.",
       },
       {
-        title: "Cross-Border Readiness",
-        description:
-          "Bridging India and Poland with practical cultural, regulatory, and operational fluency.",
+        title: "Global Fluency",
+        description: "Practical operational alignment between India, Poland, and Europe.",
       },
       {
-        title: "Unified Accountability",
-        description:
-          "Three distinct verticals governed under one corporate identity rather than fragmented standalone ventures.",
+        title: "Unity",
+        description: "Three focused businesses operating as one cohesive group.",
       },
       {
-        title: "Process Discipline",
-        description:
-          "Traceable checklists, clear milestone handoffs, and portal-backed visibility replace ad-hoc guesswork.",
+        title: "Clarity",
+        description: "Transparent milestones replacing ad-hoc guesswork.",
       },
       {
-        title: "Technology Enablement",
-        description:
-          "Using modern web platforms and automation to streamline student journeys, trade coordination, and partner reporting.",
+        title: "Technology",
+        description: "Digital platforms that make cross-border collaboration effortless.",
       },
     ],
     objectives: [
-      "Maintain full statutory and corporate transparency under the Ministry of Corporate Affairs, Government of India.",
-      "Strengthen FEREX Education as a dependable pathway for students pursuing higher education in Poland and Europe.",
-      "Develop structured, compliant import-export and global sourcing workflows under FEREX Global Trade.",
-      "Support group operations and external clients through practical software and automation built by FEREX Digital.",
-      "Formalize verified university, commercial, and technology partnerships supported by documented agreements.",
+      "Grow FEREX Education as a trusted pathway to Poland and European universities.",
+      "Develop structured, compliant cross-border trade under FEREX Global Trade.",
+      "Deliver practical software and automation through FEREX Digital.",
+      "Build verified institutional, commercial, and technology partnerships.",
     ],
     growthStrategy: [
       {
-        phase: "Foundation",
-        title: "Governance & Education Core",
-        description:
-          "Anchor statutory compliance in India, scale the FEREX Education advisory workflow and student portal, and establish verified documentation standards.",
+        phase: "01",
+        title: "Foundation",
+        description: "Strengthen governance and scale FEREX Education with student portal workflows.",
       },
       {
-        phase: "Expansion",
-        title: "Corridor & Trade Readiness",
-        description:
-          "Complete applicable trade registrations (such as GST and IEC upon operational activation), formalize buyer-supplier networks, and deepen India–Poland institutional ties.",
+        phase: "02",
+        title: "Expansion",
+        description: "Activate trade registrations, supplier networks, and India–Poland ties.",
       },
       {
-        phase: "Integration",
-        title: "Digital Scale & Group Synergy",
-        description:
-          "Expand FEREX Digital's client offerings and cross-border platforms to connect partner institutions, commercial counterparts, and students seamlessly.",
+        phase: "03",
+        title: "Integration",
+        description: "Expand digital platforms linking students, trade partners, and institutions.",
       },
     ],
     statutory: {
@@ -284,8 +274,8 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
       registrarName: "Reshu Jain (Manesar)",
       pan: "AAGCF8602A",
       tan: "CHNF04850G",
-      gstStatus: "Pending publication — update in Management Portal once verified",
-      iecStatus: "Pending publication — update in Management Portal once verified",
+      gstStatus: "To be published upon verification",
+      iecStatus: "To be published upon verification",
       registeredAddress:
         "12/640, Thachukuzhi, Companipady Road, Nellikuzhy, Kothamangalam, Ernakulam – 686691, Kerala, India",
       mcaPortalUrl: "https://www.mca.gov.in",
@@ -299,27 +289,27 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
       number: "01",
       name: "FEREX Education",
       shortName: "Education",
-      verticalLabel: "International Education Vertical",
-      tagline: "Guided Pathways to European & International Higher Education.",
+      verticalLabel: "International Education",
+      tagline: "Guided study pathways to Poland & Europe.",
       overview:
-        "FEREX Education serves as the group's international education consultancy vertical—supporting prospective students and families from initial program exploration through university applications, documentation, visa preparation, and arrival transition, centered on Poland and European destinations.",
+        "Our international education consultancy guiding students from program selection and applications through visa documentation and arrival support.",
       groupRole:
-        "Establishes the group's people-to-people bridge between India and Europe, building direct institutional familiarity and supporting students through structured digital tracking.",
-      statusLabel: "Active Vertical",
+        "Builds the group's people-to-people bridge between India and Europe.",
+      statusLabel: "Active",
       officialUrl: "https://ferexeducation.com/",
-      officialUrlLabel: "Visit ferexeducation.com",
+      officialUrlLabel: "ferexeducation.com",
       portalNote:
-        "Dedicated digital support through the FEREX Student Portal gives applicants organized visibility over application milestones, documentation checklists, and advisory communication.",
-      ctaLabel: "Discuss Education Partnerships",
+        "Applicants receive organized milestone tracking, document checklists, and advisory support through the FEREX Student Portal.",
+      ctaLabel: "Education Enquiries",
       services: [
         { id: "edu-1", label: "International education consultancy", status: "active" },
         { id: "edu-2", label: "Study-abroad guidance", status: "active" },
-        { id: "edu-3", label: "University & course selection assistance", status: "active" },
+        { id: "edu-3", label: "University & course selection", status: "active" },
         { id: "edu-4", label: "Student application support", status: "active" },
         { id: "edu-5", label: "Documentation & visa guidance", status: "active" },
-        { id: "edu-6", label: "Pre-departure & post-arrival assistance", status: "active" },
-        { id: "edu-7", label: "FEREX Student Portal support & tracking", status: "active" },
-        { id: "edu-8", label: "Document legalization & legalization guidance", status: "active" },
+        { id: "edu-6", label: "Pre-departure & post-arrival support", status: "active" },
+        { id: "edu-7", label: "FEREX Student Portal tracking", status: "active" },
+        { id: "edu-8", label: "Document legalization guidance", status: "active" },
       ],
     },
     {
@@ -327,34 +317,32 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
       number: "02",
       name: "FEREX Global Trade",
       shortName: "Global Trade",
-      verticalLabel: "International Trade Vertical",
-      tagline: "Structured Cross-Border Sourcing & Commercial Coordination.",
+      verticalLabel: "International Trade",
+      tagline: "Cross-border sourcing & commercial coordination.",
       overview:
-        "FEREX Global Trade represents the group's international commercial vertical. We are establishing structured frameworks connecting Indian and international suppliers and buyers across import-export coordination, sourcing, and commercial documentation.",
+        "Our international trade vertical developing structured import-export relationships between Indian and global suppliers and buyers.",
       groupRole:
-        "Extends the group's India–Poland and cross-border relationships into B2B commercial trade—leveraging disciplined documentation practices and digital tracking across supply chains.",
-      statusLabel: "Developing Vertical · Phased Rollout",
-      ctaLabel: "Submit Trade Enquiry",
+        "Extends the group's international corridor into structured B2B commerce.",
+      statusLabel: "Developing",
+      ctaLabel: "Trade Enquiries",
       currentHighlights: [
-        "Commercial requirement intake & opportunity scoping",
-        "Initial supplier & buyer network development",
-        "Cross-border trade feasibility & documentation planning",
-        "Direct corporate coordination for prospective import/export enquiries",
+        "Requirement intake & opportunity scoping",
+        "Supplier & buyer network development",
+        "Trade feasibility & documentation planning",
       ],
       plannedHighlights: [
-        "Active import & export execution upon completion of applicable statutory registrations (including IEC & GST)",
-        "Expanded bilateral India–Poland sourcing corridors",
-        "End-to-end shipment, customs & compliance coordination partnerships",
-        "Long-term recurring commercial distribution frameworks",
+        "Full import & export execution as applicable registrations activate",
+        "Expanded India–Poland sourcing corridors",
+        "End-to-end shipment & customs coordination",
       ],
-      processSteps: ["Enquiry", "Scoping", "Documentation", "Coordination", "Fulfilment"],
+      processSteps: ["Enquiry", "Scoping", "Documentation", "Coordination", "Delivery"],
       services: [
         { id: "trd-1", label: "International import & export", status: "planned" },
-        { id: "trd-2", label: "Global sourcing & buyer-supplier matching", status: "active" },
-        { id: "trd-3", label: "Supplier & buyer relationship management", status: "active" },
-        { id: "trd-4", label: "International trading opportunity assessment", status: "active" },
+        { id: "trd-2", label: "Global sourcing", status: "active" },
+        { id: "trd-3", label: "Supplier & buyer relationships", status: "active" },
+        { id: "trd-4", label: "Trading opportunity scoping", status: "active" },
         { id: "trd-5", label: "Cross-border commercial activities", status: "planned" },
-        { id: "trd-6", label: "Import / export documentation coordination", status: "planned" },
+        { id: "trd-6", label: "Import / export coordination", status: "planned" },
       ],
     },
     {
@@ -362,34 +350,33 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
       number: "03",
       name: "FEREX Digital",
       shortName: "Digital",
-      verticalLabel: "Technology & Digital Innovation Vertical",
-      tagline: "Software Platforms, Web Engineering & Workflow Automation.",
+      verticalLabel: "Technology & Innovation",
+      tagline: "Software platforms, web engineering & automation.",
       overview:
-        "FEREX Digital is the group's internal technology engine and external digital solutions vertical. It develops modern websites, operational portals, and business workflow tools powering FEREX divisions as well as select business requirements.",
+        "Our technology vertical building digital products, web platforms, and workflow automation for the group and partner organizations.",
       groupRole:
-        "Delivers the software backbone—including corporate portals and the FEREX Student Portal ecosystem—while translating real operational experience into scalable technology solutions.",
+        "Powers the group's digital backbone, portals, and modern client systems.",
       statusLabel: "Active & Expanding",
-      ctaLabel: "Discuss Digital Solutions",
+      ctaLabel: "Digital Enquiries",
       currentHighlights: [
-        "Modern corporate websites & responsive web applications",
-        "Student & operational workflow portals (supporting the FEREX ecosystem)",
-        "Structured UI/UX architecture & brand-aligned digital presence",
-        "Business process mapping & lightweight workflow automation",
+        "Corporate websites & web applications",
+        "Operational & student workflow portals",
+        "UI/UX design & process automation",
       ],
       plannedHighlights: [
-        "Modular enterprise automation suites & custom analytics dashboards",
-        "Cross-border trade documentation & tracking toolsets",
-        "Expanded external enterprise digital transformation engagements",
+        "Custom mobile apps & analytics suites",
+        "Trade documentation & partner portals",
+        "Expanded enterprise transformation engagements",
       ],
       services: [
         { id: "dig-1", label: "Software development", status: "active" },
-        { id: "dig-2", label: "Digital products & web platforms", status: "active" },
-        { id: "dig-3", label: "Web & responsive application development", status: "active" },
-        { id: "dig-4", label: "Business workflow automation", status: "active" },
-        { id: "dig-5", label: "Custom mobile & cross-platform apps", status: "in-development" },
-        { id: "dig-6", label: "Enterprise digital transformation suites", status: "in-development" },
-        { id: "dig-7", label: "Trade & partner management portals", status: "in-development" },
-        { id: "dig-8", label: "Technology advisory & integration", status: "active" },
+        { id: "dig-2", label: "Digital products & platforms", status: "active" },
+        { id: "dig-3", label: "Web & application development", status: "active" },
+        { id: "dig-4", label: "Business automation", status: "active" },
+        { id: "dig-5", label: "Custom mobile applications", status: "in-development" },
+        { id: "dig-6", label: "Digital transformation suites", status: "in-development" },
+        { id: "dig-7", label: "Partner management portals", status: "in-development" },
+        { id: "dig-8", label: "Technology solutions & integration", status: "active" },
       ],
     },
   ],
@@ -397,15 +384,13 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
     {
       id: "registered",
       number: "01",
-      label: "Registered Corporate Location",
-      badge: "Verified RoC Record",
-      summary:
-        "Official legal seat of FEREX VENTURES PRIVATE LIMITED as recorded with the Ministry of Corporate Affairs, Government of India.",
+      label: "Registered Location",
+      badge: "Verified",
+      summary: "Official corporate seat in India.",
       locations: [
         {
           region: "Kerala, India",
-          detail:
-            "12/640, Thachukuzhi, Companipady Road, Nellikuzhy, Kothamangalam, Ernakulam – 686691",
+          detail: "Kothamangalam, Ernakulam – 686691",
           status: "Registered Office",
         },
       ],
@@ -413,15 +398,13 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
     {
       id: "operational",
       number: "02",
-      label: "Operational Locations",
-      badge: "Current Operations",
-      summary:
-        "Locations from which current administrative, advisory, and digital coordination activities are managed. We do not list planned offices as existing branches.",
+      label: "Operational Base",
+      badge: "Active",
+      summary: "Where day-to-day activities are coordinated.",
       locations: [
         {
-          region: "India (Kerala Base)",
-          detail:
-            "Core corporate administration, student advisory coordination, digital engineering, and trade scoping.",
+          region: "India (Kerala)",
+          detail: "Administration, education advisory, digital work, and trade scoping.",
           status: "Active Base",
         },
       ],
@@ -429,42 +412,37 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
     {
       id: "served",
       number: "03",
-      label: "Markets Currently Served",
-      badge: "Active Corridors",
-      summary:
-        "Regions connected through active international education advisory, digital portals, and prospective commercial dialogue.",
+      label: "Markets Served",
+      badge: "Current",
+      summary: "Regions connected through active programs and enquiries.",
       locations: [
         {
           region: "India",
-          detail: "Prospective students, families, and digital/commercial enquiry counterparts.",
-          status: "Active Market",
+          detail: "Students, families, and digital or commercial enquiries.",
+          status: "Active",
         },
         {
-          region: "Poland & European Study Destinations",
-          detail:
-            "Primary focus corridor for FEREX Education admissions guidance and institutional outreach (including Germany, Italy, Spain, and France pathways as supported via ferexeducation.com).",
-          status: "Education Corridor",
+          region: "Poland & Europe",
+          detail: "International education pathways via ferexeducation.com.",
+          status: "Education",
         },
       ],
     },
     {
       id: "planned",
       number: "04",
-      label: "Planned Expansion Markets",
-      badge: "Planned — Not Yet Existing Offices",
-      summary:
-        "Target markets under strategic evaluation and partnership development. These are future ambitions and are not currently registered branch offices.",
+      label: "Planned Markets",
+      badge: "Future",
+      summary: "Target markets — not yet existing offices.",
       locations: [
         {
-          region: "Poland (Local Liaison & Trade Presence)",
-          detail:
-            "Planned formal operational expansion to deepen university relations, post-arrival support, and bilateral trade coordination.",
+          region: "Poland (Local Presence)",
+          detail: "Planned liaison and bilateral trade expansion.",
           status: "Planned",
         },
         {
-          region: "Broader EU & International Trade Corridors",
-          detail:
-            "Phased exploration of European sourcing, import-export buyers, and technology collaborations subject to regulatory readiness.",
+          region: "Broader EU & Global",
+          detail: "Phased sourcing, buyer, and technology corridors.",
           status: "Planned",
         },
       ],
@@ -475,32 +453,28 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
       id: "dir-akhil",
       name: "Akhil Manoj",
       role: "Managing Director",
-      division: "Group Leadership · Board of Directors",
-      bio: "Verified Board Director of FEREX VENTURES PRIVATE LIMITED (CIN: U46900KL2026PTC100662). Full approved executive biography and approved portrait photography can be published directly through the Management Content Portal.",
-      expertise: [
-        "Corporate Strategy",
-        "Group Governance",
-        "International Education & Europe Orientation",
-      ],
-      verifiedSource: "MCA Corporate Registry Record",
+      division: "Board of Directors",
+      bio: "Leading corporate strategy, group direction, and international orientation across FEREX Education, Global Trade, and Digital.",
+      expertise: ["Strategy", "Governance", "Europe Focus"],
+      verifiedSource: "Official Corporate Record",
     },
     {
       id: "dir-manoj",
       name: "Manoj Kanjiravila Nadarajan",
       role: "Director",
-      division: "Group Leadership · Board of Directors",
-      bio: "Verified Board Director of FEREX VENTURES PRIVATE LIMITED (CIN: U46900KL2026PTC100662). Full approved professional biography and approved portrait photography can be published directly through the Management Content Portal.",
-      expertise: ["Board Oversight", "Corporate Operations", "Business Development"],
-      verifiedSource: "MCA Corporate Registry Record",
+      division: "Board of Directors",
+      bio: "Supporting board oversight, corporate operations, and long-term business development.",
+      expertise: ["Oversight", "Operations", "Development"],
+      verifiedSource: "Official Corporate Record",
     },
     {
       id: "head-divisions",
-      name: "Division Leadership Appointments",
-      role: "Education · Global Trade · Digital Leads",
-      division: "Management Team — Editable in CMS",
-      bio: "Individual division head profiles are published here only once names, verified professional histories, and approved photographs are cleared by management.",
-      expertise: ["FEREX Education", "FEREX Global Trade", "FEREX Digital"],
-      verifiedSource: "Pending Management Publication",
+      name: "Division Leadership",
+      role: "Education · Trade · Digital",
+      division: "Management Team",
+      bio: "Dedicated vertical leads appointed as each division scales. Approved biographies and portraits are published upon appointment.",
+      expertise: ["Education", "Global Trade", "Digital"],
+      verifiedSource: "Upcoming Appointments",
       isPlaceholder: true,
     },
   ],
@@ -508,29 +482,29 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
   news: [
     {
       id: "news-incorp",
-      date: "5 February 2026",
-      category: "Corporate Governance",
-      title: "FEREX VENTURES PRIVATE LIMITED Formally Incorporated in India",
+      date: "5 Feb 2026",
+      category: "Group",
+      title: "FEREX Ventures Formally Established in India",
       summary:
-        "Incorporated under the Companies Act, 2013 (CIN: U46900KL2026PTC100662) through the Central Registration Centre, Ministry of Corporate Affairs, Government of India, with its registered office in Ernakulam, Kerala.",
+        "Incorporated in Kerala to unify education advisory, global trade, and digital solutions under one corporate structure.",
       verified: true,
     },
     {
       id: "news-edu-portal",
       date: "2026",
-      category: "FEREX Education",
-      title: "International Education Vertical Live at ferexeducation.com",
+      category: "Education",
+      title: "FEREX Education Live at ferexeducation.com",
       summary:
-        "FEREX Education serves prospective students pursuing higher education in Poland and Europe with structured guidance covering university selection, applications, documentation, and the FEREX Student Portal.",
+        "Serving prospective students targeting Poland and Europe with structured guidance and the FEREX Student Portal.",
       verified: true,
     },
     {
       id: "news-digital-profile",
       date: "2026",
-      category: "Corporate Communication",
-      title: "Unified Corporate Profile & Enquiry Routing Launched",
+      category: "Digital",
+      title: "Refreshed Corporate Portal Launched",
       summary:
-        "The refreshed corporate portal consolidates verified statutory records, three-division transparency (Education, Global Trade, Digital), and structured enquiry routing for institutions, buyers, and collaborators.",
+        "Presenting our three verticals, India–Poland focus, and direct enquiry routing for partners and institutions.",
       verified: true,
     },
   ],
@@ -541,51 +515,40 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
     digitalEmail: "",
     phone: "",
     whatsapp: "",
-    officeHours: "Monday – Saturday · IST (Business Hours)",
+    officeHours: "Monday – Saturday · IST",
     websiteUrl: "https://www.ferexventures.com/",
     educationWebsiteUrl: "https://ferexeducation.com/",
     registeredOffice:
       "12/640, Thachukuzhi, Companipady Road, Nellikuzhy, Kothamangalam, Ernakulam – 686691, Kerala, India",
-    polandNote: "International corridor focus — no registered branch address published.",
-    contactNote:
-      "Official email addresses and verified direct telephone numbers can be configured by management inside the Management Portal (/admin). Use the structured enquiry form to route your message directly to the right division.",
+    polandNote: "International focus market — no registered branch address published.",
+    contactNote: "Use the form to route your enquiry directly to the right team.",
   },
   faqs: [
     {
-      question: "What is FEREX VENTURES PRIVATE LIMITED?",
+      question: "What does FEREX Ventures do?",
       answer:
-        "FEREX VENTURES PRIVATE LIMITED (CIN: U46900KL2026PTC100662) is a private limited company incorporated in India on 5 February 2026 under the Companies Act, 2013. It serves as the parent corporate group for three verticals: FEREX Education, FEREX Global Trade, and FEREX Digital.",
+        "FEREX Ventures is a diversified group uniting three divisions: FEREX Education (study-abroad consultancy), FEREX Global Trade (import/export & sourcing), and FEREX Digital (software, web platforms & automation).",
     },
     {
-      question: "Which divisions operate under FEREX Ventures?",
+      question: "Where can I explore FEREX Education?",
       answer:
-        "The corporate group features strictly three business divisions: FEREX Education (international education consultancy), FEREX Global Trade (international import/export and sourcing vertical), and FEREX Digital (software, web platforms, and workflow automation).",
+        "Visit https://ferexeducation.com/ for international study pathways, admissions support, and access to the FEREX Student Portal.",
     },
     {
-      question: "Where is the official website for FEREX Education?",
+      question: "Do you have an office in Poland?",
       answer:
-        "FEREX Education operates its dedicated vertical website at https://ferexeducation.com/, providing study-abroad advisory information and access to the FEREX Student Portal.",
+        "Our registered office is in Kerala, India. Poland is our key European corridor and a planned future expansion market, not currently a registered branch office.",
     },
     {
-      question: "Does FEREX Ventures already have a registered office in Poland?",
+      question: "Are all trade and digital services active today?",
       answer:
-        "No. Our registered corporate office is in Kothamangalam, Ernakulam, Kerala, India (as recorded with the Ministry of Corporate Affairs). Poland is a key international market connection and planned expansion area—not currently described as an existing registered branch office.",
+        "We clearly label what is active today versus what is in development or planned inside each division section.",
     },
     {
-      question: "How can universities, suppliers, or technology partners verify the company?",
+      question: "Where are the official company details?",
       answer:
-        "Corporate registration details—including CIN U46900KL2026PTC100662, incorporation date (5 February 2026), PAN, TAN, and registered office address—are published in the Corporate Documentation & Trust section and can be independently verified on mca.gov.in.",
-    },
-    {
-      question: "Are all Global Trade and Digital services currently active?",
-      answer:
-        "We explicitly distinguish operational capabilities from planned and in-development initiatives inside each division card. Applicable registrations such as GST and IEC will be published once verified and active.",
-    },
-    {
-      question: "How does management update company info, partnerships, and enquiries?",
-      answer:
-        "Authorized management can open the Management Portal (/admin) to update company profile details, division descriptions, leadership profiles, verified partnerships, announcements, contact info, and review routed enquiries.",
+        "Full verified corporate details—including CIN, PAN, TAN, incorporation date, and registered address—are available in the Corporate Details section above the footer.",
     },
   ],
-  lastUpdated: "2026-12-23",
+  lastUpdated: "2026-12-26",
 };

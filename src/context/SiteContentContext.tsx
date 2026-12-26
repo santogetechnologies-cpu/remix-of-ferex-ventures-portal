@@ -14,7 +14,7 @@ import {
   type SiteContent,
 } from "@/data/defaultContent";
 
-const CONTENT_STORAGE_KEY = "ferex_corporate_cms_content_v1";
+const CONTENT_STORAGE_KEY = "ferex_corporate_cms_content_v2";
 const ENQUIRIES_STORAGE_KEY = "ferex_corporate_cms_enquiries_v1";
 
 interface SiteContentContextValue {
