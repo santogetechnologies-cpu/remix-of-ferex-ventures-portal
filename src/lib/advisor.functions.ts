@@ -1,7 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 
 export type AdvisorResult = {
-  business: "Ferex Education" | "Ferex Global Trade" | "Rimi Frozen" | "Ferex Digital";
+  business: "FEREX Education" | "FEREX Global Trade" | "FEREX Digital";
   confidence: "high" | "medium" | "low";
   summary: string;
   reasoning: string;
@@ -16,7 +16,10 @@ const schema = {
   additionalProperties: false,
   required: ["business", "confidence", "summary", "reasoning", "nextSteps", "questionsToPrepare"],
   properties: {
-    business: { type: "string", enum: ["Ferex Education", "Ferex Global Trade", "Rimi Frozen", "Ferex Digital"] },
+    business: {
+      type: "string",
+      enum: ["FEREX Education", "FEREX Global Trade", "FEREX Digital"],
+    },
     confidence: { type: "string", enum: ["high", "medium", "low"] },
     summary: { type: "string" },
     reasoning: { type: "string" },
@@ -25,27 +28,31 @@ const schema = {
   },
 };
 
-const instructions = `You are the Ferex Ventures enquiry advisor. Ferex has four businesses:
-- Ferex Education: study-abroad counselling, university selection, applications, documentation, admissions, visa guidance.
-- Ferex Global Trade: import/export, sourcing, international trade partnerships, market entry.
-- Rimi Frozen: frozen food supply and distribution for distributors, wholesalers, retailers, food businesses.
-- Ferex Digital: websites, apps, software, automation and digital solutions for businesses.
-Read the prospect's need, pick the single best-fit business, and prepare tailored next steps.
-Rules: write in plain friendly English, 2nd person. summary: one sentence. reasoning: 1-2 sentences. nextSteps: 3-5 short concrete actions, the last one being to send an enquiry to the Ferex team. questionsToPrepare: 3-4 details the prospect should have ready. Never invent prices, timelines, guarantees or statistics. If the request is unrelated to all four, choose the closest and set confidence low.`;
+const instructions = `You are the FEREX VENTURES PRIVATE LIMITED enquiry routing advisor. FEREX Ventures operates strictly three business divisions:
+- FEREX Education (https://ferexeducation.com/): international education consultancy, study-abroad guidance, university & course selection, student application support, documentation & visa guidance, pre-departure & post-arrival support, FEREX Student Portal.
+- FEREX Global Trade: international import/export scoping, global sourcing, supplier & buyer relationships, cross-border commercial coordination (clearly noting operational rollout is phased alongside applicable statutory registrations).
+- FEREX Digital: software development, digital products & web platforms, web/app development, business workflow automation, technology solutions & digital transformation.
+Read the visitor's requirement, select the single best-fit division, and outline practical next steps.
+Rules: plain professional English, 2nd person. summary: one concise sentence. reasoning: 1-2 sentences. nextSteps: 3-4 concrete actions ending with submitting an enquiry to the FEREX Ventures team. questionsToPrepare: 3-4 details to prepare. Never invent prices, timelines, licenses, guarantees, university names, or statistics. If unrelated to all three, choose the closest and set confidence to low.`;
 
 export const recommendFerexBusiness = createServerFn({ method: "POST" })
   .inputValidator((input: { need: string }) => {
     const need = String(input?.need ?? "").trim();
-    if (need.length < 10) throw new Error("Please describe your need in a little more detail.");
+    if (need.length < 10)
+      throw new Error("Please describe your requirement in a little more detail.");
     return { need: need.slice(0, 2000) };
   })
   .handler(async ({ data }): Promise<AdvisorResponse> => {
-    const apiKey = process.env.LOVABLE_API_KEY;
-    if (!apiKey) return { ok: false, error: "The advisor is not configured yet." };
+    const apiKey = process.env["LOVABLE_API_KEY"];
+    if (!apiKey) return { ok: false, error: "UNCONFIGURED" };
 
     const res = await fetch("https://ai.gateway.lovable.dev/v1/responses", {
       method: "POST",
-      headers: { "Content-Type": "application/json", "Lovable-API-Key": apiKey, "X-Lovable-AIG-SDK": "fetch" },
+      headers: {
+        "Content-Type": "application/json",
+        "Lovable-API-Key": apiKey,
+        "X-Lovable-AIG-SDK": "fetch",
+      },
       body: JSON.stringify({
         model: "openai/gpt-6-astra",
         instructions,
@@ -61,9 +68,12 @@ export const recommendFerexBusiness = createServerFn({ method: "POST" })
     if (!res.ok || !res.body) {
       const body = await res.text().catch(() => "");
       console.error("Advisor gateway error", res.status, body.slice(0, 500));
-      if (res.status === 429) return { ok: false, error: "The advisor is busy right now. Please try again in a moment." };
-      if (res.status === 402 || res.status === 403) return { ok: false, error: "The advisor is temporarily unavailable. Please use the enquiry form below." };
-      return { ok: false, error: "We couldn't prepare a recommendation. Please try again." };
+      if (res.status === 429)
+        return {
+          ok: false,
+          error: "The routing advisor is busy right now. Please try again shortly.",
+        };
+      return { ok: false, error: "UNCONFIGURED" };
     }
 
     const reader = res.body.getReader();
@@ -85,22 +95,23 @@ export const recommendFerexBusiness = createServerFn({ method: "POST" })
           try {
             const evt = JSON.parse(payload);
             if (evt.type === "response.output_text.delta") text += evt.delta ?? "";
-            if (evt.type === "response.refusal.delta" || evt.type === "response.refusal.done") refused = true;
+            if (evt.type === "response.refusal.delta" || evt.type === "response.refusal.done")
+              refused = true;
             if (evt.type === "response.failed" || evt.type === "error") {
               console.error("Advisor stream error", payload.slice(0, 500));
-              return { ok: false, error: "We couldn't prepare a recommendation. Please try again." };
+              return { ok: false, error: "UNCONFIGURED" };
             }
           } catch {
-            /* ignore partial */
+            /* ignore partial chunk */
           }
         }
       }
     }
 
-    if (refused || !text) return { ok: false, error: "The advisor couldn't help with that request. Please use the enquiry form below." };
+    if (refused || !text) return { ok: false, error: "UNCONFIGURED" };
     try {
       return { ok: true, result: JSON.parse(text) as AdvisorResult };
     } catch {
-      return { ok: false, error: "We couldn't prepare a recommendation. Please try again." };
+      return { ok: false, error: "UNCONFIGURED" };
     }
   });

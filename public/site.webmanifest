@@ -1,11 +1,11 @@
 {
-  "name": "Ferex Ventures",
-  "short_name": "Ferex",
-  "description": "Building opportunities across education, global trade, food distribution, and digital solutions.",
+  "name": "FEREX VENTURES PRIVATE LIMITED",
+  "short_name": "FEREX",
+  "description": "Corporate group connecting FEREX Education, FEREX Global Trade, and FEREX Digital across India and international markets.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F8EEE8",
-  "theme_color": "#700038",
+  "background_color": "#FFFFFF",
+  "theme_color": "#5A0122",
   "icons": [
     { "src": "/app-icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/app-icon-512.png", "sizes": "512x512", "type": "image/png" }
